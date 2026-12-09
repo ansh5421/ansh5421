@@ -22,13 +22,25 @@ I'm currently building my foundation in computer science through Data Structures
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-### 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ansh5421&show_icons=true&theme=github_dark&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ansh5421&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=ansh5421&theme=github-dark-blue&hide_border=true" width="48%" />
+</p>
 
-### 📈 Contribution Activity
+## 📈 Contribution Activity
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ansh5421&theme=github-compact)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ansh5421&theme=github-compact&hide_border=true)
+
+## 🧩 LeetCode Statistics
+
+<p align="center">
+  <a href="https://leetcode.com/u/ansh5421/">
+    <img src="https://leetcard.jacoblin.cool/ansh5421?theme=dark&font=Roboto&ext=heatmap" alt="LeetCode Stats" />
+  </a>
+</p>
+
 
 ### 🔗 Connect With Me
 
