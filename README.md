@@ -25,13 +25,17 @@ I'm currently building my foundation in computer science through Data Structures
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ansh5421&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
-  <img src="https://streak-stats.demolab.com/?user=ansh5421&theme=github-dark-blue&hide_border=true" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=ansh5421&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
 
-## 📈 Contribution Activity
+## 🧩 LeetCode Statistics
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ansh5421&theme=github-compact&hide_border=true)
+<p align="center">
+  <a href="https://leetcode.com/u/ansh5421/">
+    <img src="https://leetcard.jacoblin.cool/ansh5421?theme=dark&font=Roboto&ext=heatmap" alt="LeetCode Stats" />
+  </a>
+</p>
+
 
 ## 🧩 LeetCode Statistics
 
