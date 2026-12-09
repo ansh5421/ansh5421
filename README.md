@@ -37,15 +37,6 @@ I'm currently building my foundation in computer science through Data Structures
 </p>
 
 
-## 🧩 LeetCode Statistics
-
-<p align="center">
-  <a href="https://leetcode.com/u/ansh5421/">
-    <img src="https://leetcard.jacoblin.cool/ansh5421?theme=dark&font=Roboto&ext=heatmap" alt="LeetCode Stats" />
-  </a>
-</p>
-
-
 ### 🔗 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/ansh5421)
